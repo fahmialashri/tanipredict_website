@@ -1,0 +1,9 @@
+tfjs_graph_model
+tfjs_graph_model_1
+tfjs_graph_model_2
+tfjs_graph_model_tomat
+
+*.zip
+.DS_Store
+node_modules
+.env.local
